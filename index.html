@@ -13,6 +13,7 @@
       <img src="assets/odin-lined.png" alt="Odin logo" class="odin-logo">
       <h1 class="Odin">Odin</h1>
     </div>
+    <div class="credits">Photo by Hale West on Unsplash</div>
   </div>
   <div class="form-container">
     <div class="introduction">
@@ -23,15 +24,31 @@
     </div>
     <div class="form-body">
       <h2>Let's do this!</h2>
-        <div class="form-card">
-          <div class="column"></div>
-          <div class="column"></div>
-        </div>
-
-    </div>
-    <div class="outro">
-      <button>Create Account</button>
-      <p>Already have an account?Log in</p>
+        <form action="POST">
+          <div class="form-card">
+            <div class="column">
+              <p><label for="first-name">FIRST NAME</label></p>
+              <input type="text" id="first-name" name="first-name">
+              <p><label for="email">EMAIL</label></p>
+              <input type="email" id="email" name="email">
+              <p><label for="pw">PASSWORD</label></p>
+              <input type="password" id="pw" name="pw">
+            </div>
+            <div class="column">
+              <p><label for="last-name">LAST NAME</label></p>
+              <input type="text" id="last-name" name="last-name">
+              <p><label for="phone-number">PHONE NUMBER</label></p>
+              <input type="text" id="phone-number" name="phone number" pattern="((^(\+)(\d){12}$)|(^\d{11}$))">
+              <p><label for="confirm-pw">CONFIRM PASSWORD</label></p>
+              <input type="password" id="confirm-pw" name="confirm-pw">
+            </div>
+          </div>
+          
+              </div>
+              <div class="outro">
+                <button>Create Account</button>
+        </form>
+      <p>Already have an account?<span class="log-in">Log in</span></p>
     </div>
   </div>
 </body>
