@@ -8,7 +8,7 @@
 </head>
 <body>
   <div class="cover-photo-container">
-    <img src="assets/cover-photo.jpg" alt="Odin logo and cover photo" >
+    
     <div class="card-body">
       <img src="assets/odin-lined.png" alt="Odin logo" class="odin-logo">
       <h1 class="Odin">Odin</h1>
@@ -28,19 +28,19 @@
           <div class="form-card">
             <div class="column">
               <p><label for="first-name">FIRST NAME</label></p>
-              <input type="text" id="first-name" name="first-name">
+              <input type="text" id="first-name" name="first-name" required>
               <p><label for="email">EMAIL</label></p>
-              <input type="email" id="email" name="email">
+              <input type="email" id="email" name="email" required>
               <p><label for="pw">PASSWORD</label></p>
-              <input type="password" id="pw" name="pw">
+              <input type="password" id="pw" name="pw" required minlength="5">
             </div>
-            <div class="column">
+            <div class="second column">
               <p><label for="last-name">LAST NAME</label></p>
-              <input type="text" id="last-name" name="last-name">
+              <input type="text" id="last-name" name="last-name" required>
               <p><label for="phone-number">PHONE NUMBER</label></p>
-              <input type="text" id="phone-number" name="phone number" pattern="((^(\+)(\d){12}$)|(^\d{11}$))">
+              <input type="text" id="phone-number" name="phone number" pattern="((^(\+)(\d){12}$)|(^\d{11}$))" required>
               <p><label for="confirm-pw">CONFIRM PASSWORD</label></p>
-              <input type="password" id="confirm-pw" name="confirm-pw">
+              <input type="password" id="confirm-pw" name="confirm-pw" required minlength="5">
             </div>
           </div>
           

@@ -38,6 +38,7 @@ body {
   line-height: 1.5;
   /* 5. Improve text rendering */
   -webkit-font-smoothing: antialiased;
+  height:100vh;
 }
 
 /* 6. Improve media defaults */
@@ -71,24 +72,106 @@ h1, h2, h3, h4, h5, h6 {
   isolation: isolate;
 }
 
+
 body {
-    
+    display:flex;
+}
+
+.form-container {
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+}
+
+.form-container > div {
+  padding-left: 30px;
+  margin:10px;
+}
+
+.form-body > h2 {
+  margin:10px;
+  margin-left: 0;
 }
 .card-body h1 {
     font-family:'Norse',serif;
     color:white;
+    
+    
 }
 
 .card-body {
+    display:flex;
     background-color: black;
     opacity:0.6;
     position:absolute;
+    width:100%;
+    justify-content:center;
+    top:20vh;
 }
 
+.card-body> img {
+  height:auto;
+  width:5rem;
+}
+
+.card-body>h1 {
+  font-size:5rem;
+}
 .cover-photo-container {
     position:relative;
+    width:30vw;
+    background-image: url("assets/cover-photo.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 
-img[src="assets/cover-photo.jpg"] {
+.introduction h3,.outro button {
+  margin:8px;
+  margin-left: 0;
+}
+
+.form-body {
+    border-top:1px solid rgb(226, 226, 226);
+    border-bottom: 1px solid grey;
+    box-shadow:0 4px 8px 0 rgba(0, 0, 0, 0.2)
+    
+}
+
+.second {
+  margin-left:60px;
+}
+.form-card {
+    display:flex;
+    
+}
+.form-card input {
+  margin-bottom: 20px;
+}
+.credits {
     position:absolute;
+    color:white;
+    bottom:0;
+    left:60px;
+}
+
+button {
+  background-color:#596D48;
+  color:white;
+  border-radius:3px;
+  font-weight:800;
+}
+
+.log-in {
+  color:#596D48;
+  font-weight:800;
+}
+
+input[type="password"]:invalid {
+  border:1px solid red;
+}
+
+input:focus {
+  border:1px solid blue;
+  box-shadow:0px 4px 8px 0 lightblue;
 }
