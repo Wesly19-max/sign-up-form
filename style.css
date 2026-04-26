@@ -70,3 +70,25 @@ h1, h2, h3, h4, h5, h6 {
 #root, #__next {
   isolation: isolate;
 }
+
+body {
+    
+}
+.card-body h1 {
+    font-family:'Norse',serif;
+    color:white;
+}
+
+.card-body {
+    background-color: black;
+    opacity:0.6;
+    position:absolute;
+}
+
+.cover-photo-container {
+    position:relative;
+}
+
+img[src="assets/cover-photo.jpg"] {
+    position:absolute;
+}
